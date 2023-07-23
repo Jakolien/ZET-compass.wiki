@@ -2,7 +2,7 @@
 
 In de applicatie wordt er gebruik gemaakt van een SQLite database voor het bijhouden van de scenario-data. Vanwege de vele scenario's is het direct lezen vanuit een Excel bestand niet geschikt voor deze situatie. Het duurt minuten voordat alle data is ingelezen door Python, waar de database er een fractie van een seconde over doet om alle data op te zoeken.
 
-## De Locatie
+## De data map
 
 Alle bestanden gerelateerd aan de database zijn te vinden in de ```/data``` map. Deze staat op het hoogste niveau van het project. In deze map staan vier bestanden. Het kan zijn dat het database bestand ```data.sqlite``` nog niet aanwezig is. Deze wordt aangemaakt door middel van het python bestand in dezelfde map. Alle andere bestanden dienen aanwezig te zijn. De bestanden zijn:
 
@@ -11,7 +11,7 @@ Alle bestanden gerelateerd aan de database zijn te vinden in de ```/data``` map.
 - ```database_seeder.py``` is het script om de database te maken en te vullen
 - ```scenarios.xlsx``` het meest recente scenario bestand
 
-## Het Script
+## De database bijwerken
 
 _De anaconda omgeving dient te zijn geïnstalleerd voodat het script kan worden uitgevoerd._
 
