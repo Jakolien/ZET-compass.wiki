@@ -6,8 +6,8 @@ De wiki is opgedeeld in de volgende hoofdstukken:
 
 [2. De Database Aanmaken en Bijwerken](https://github.com/Jakolien/ZET-compass/wiki/2.-De-Database-Aanmaken-en-Bijwerken)
 
-[3. De Applicatie Uitvoeren]()
+[3. De Applicatie Uitvoeren](https://github.com/Jakolien/ZET-compass/wiki/3.-De-Applicatie-Uitvoeren)
 
-[4. Technische Beschrijving]()
+[4. Technische Beschrijving](https://github.com/Jakolien/ZET-compass/wiki/4.-Technische-Beschrijving)
 
 [5. API Instructies](https://github.com/Jakolien/ZET-compass/wiki/5.-API-Instructies)
